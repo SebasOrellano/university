@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center> 
+    <div class="container">
+    <h1> Gestion estudiantes </h1>    
+    </div>
+
+    <h2> nuevo estudiante</h2>
+    <form action="" id="student-form">
+        <input type="hidden" id="student-id"
+    <div>
+        <label for="name">Nombre </label> 
+        <input type="text" id="name" name="name" required minlength="2" placeholder="Digite Nombre"> 
+        <br><br>
+    </div>
+ <div>
+        <label for="name"> Edad </label>
+        <input type="number" id="age" name="age" required minlength="1" placeholder="Digite su edad"> 
+    </div>
+     <div>
+        <label for="name"> Nota </label>
+        <input type="number" id="grade" name="grade" required minlength="0" max="5" placeholder="Digite Nota 0-5"> 
+    </div>
+    <button type="submit" id="submit-btn">Guardar</button>
+    <button type="button" id="submit-btn"> Cancelar </button>
+    </form>
+    <div>
+        <h2>Lista de estudiantes</h2>
+        <table><thead>
+            <tr>
+                <td> ID </td>
+                <td> Nombre </td>
+                <td> Edad </td>
+                <td> Nota </td>
+                <td> Acciones</td>
+            </tr>
+        </thead></table>
+    <tbody id="student-list"></tbody>
+    </div>
+    <script src="index.js"></script>
+    </center>
+</body>
+</html>
